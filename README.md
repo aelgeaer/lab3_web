@@ -1,3 +1,7 @@
+<img width="1004" height="504" alt="image" src="https://github.com/user-attachments/assets/d4cbb7f8-eb53-4499-99b2-5d172b0f2916" />
+<img width="960" height="475" alt="image" src="https://github.com/user-attachments/assets/979f08b4-2385-4073-ab15-0156e25eb9dc" />
+<img width="894" height="448" alt="image" src="https://github.com/user-attachments/assets/4968aafd-3c95-4591-b2f4-b1de74767fef" />
+
 # lab3_Dawam_A_K
 
 **ИМЯ**: Давам Алгар Кабирул  
